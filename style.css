@@ -1,0 +1,775 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Fira Sans', Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.55;
+    color: #1C1F23;
+    background: #F2F2EF;
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
+ul, ol{
+    list-style: none;
+}
+h1, h2, h3, legend, summary{
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    text-transform: uppercase;
+    line-height: 1;
+}
+h2{
+    font-size: 60px;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+h3{
+    font-size: 28px;
+}
+section{
+    padding: 120px 200px;
+    scroll-margin-top: 92px;
+}
+.nadpis{
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+.nadpis::before{
+    content: '';
+    display: inline-block;
+    width: 34px;
+    height: 4px;
+    margin: 0 12px 4px 0;
+    background: #FFC20E;
+}
+.podzagolovok{
+    font-size: 20px;
+    color: #8A9099;
+    margin: -20px 0 40px;
+}
+
+.knopka{
+    display: inline-block;
+    padding: 20px 38px;
+    border: 2px solid #FFC20E;
+    border-radius: 2px;
+    background: #FFC20E;
+    color: #1C1F23;
+    font-family: 'Fira Sans', Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    cursor: pointer;
+}
+.knopka:hover{
+    background: #E5AC00;
+    border-color: #E5AC00;
+}
+.knopka_kontur{
+    background: none;
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+    margin-left: 14px;
+}
+.knopka_kontur:hover{
+    color: #1C1F23;
+}
+.knopka_temnaya{
+    background: #1C1F23;
+    border-color: #1C1F23;
+    color: #FFFFFF;
+}
+.knopka_temnaya:hover{
+    background: #000000;
+    border-color: #000000;
+}
+
+.verh_stroka{
+    display: flex;
+    gap: 5px;
+    padding: 9px 200px;
+    background: #1C1F23;
+    color: #B9BEC5;
+    font-size: 14px;
+}
+.verh_stroka span{
+    margin-left: auto;
+}
+.verh_stroka b{
+    color: #FFC20E;
+    font-weight: 600;
+}
+.shapka{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 56px;
+    height: 92px;
+    padding: 0 200px;
+    background: #FFFFFF;
+    border-bottom: 1px solid #D9DAD5;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 28px;
+    font-weight: 800;
+}
+.logo img{
+    margin-right: 14px;
+}
+.logo span{
+    align-self: flex-end;
+    margin: 0 0 8px 8px;
+    font-family: 'Fira Sans', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    color: #8A9099;
+}
+.menu{
+    display: flex;
+    gap: 40px;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.menu a{
+    padding: 34px 0;
+    border-bottom: 4px solid transparent;
+}
+.menu a:hover{
+    border-color: #FFC20E;
+}
+.telefon{
+    margin-left: auto;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.glavnaya{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 200px;
+    background: #1C1F23 repeating-linear-gradient(-45deg, #2A2E34 0 30px, #1C1F23 30px 60px) no-repeat right top;
+    background-size: 46% 100%;
+    color: #FFFFFF;
+}
+.glavnaya_sleva{
+    width: 820px;
+}
+.glavnaya h1{
+    font-size: 104px;
+    font-weight: 800;
+}
+.glavnaya h1 span{
+    display: block;
+    color: #FFC20E;
+}
+.glavnaya .nadpis{
+    color: #FFFFFF;
+}
+.glavnaya_tekst{
+    font-size: 22px;
+    color: #B9BEC5;
+    max-width: 640px;
+    margin: 34px 0 46px;
+}
+.cifry{
+    display: flex;
+    margin-top: 70px;
+    border-top: 1px solid #3A3F46;
+}
+.cifry p{
+    padding: 26px 40px 0 0;
+    margin-right: 40px;
+    border-right: 1px solid #3A3F46;
+    font-size: 15px;
+    color: #B9BEC5;
+}
+.cifry p:last-child{
+    border: none;
+}
+.cifry b{
+    display: block;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 50px;
+    color: #FFC20E;
+}
+.tyagach{
+    width: 680px;
+}
+
+.marki{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 96px;
+    padding: 0 200px;
+    background: #FFC20E;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 34px;
+    font-weight: 800;
+}
+.marki i{
+    width: 10px;
+    height: 10px;
+    background: #1C1F23;
+    transform: rotate(45deg);
+}
+
+.plitki{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    border: 2px solid #D9DAD5;
+    background: #D9DAD5;
+}
+.plitka{
+    width: calc(25% - 1.5px);
+    min-height: 340px;
+    padding: 44px 36px;
+    background: #FFFFFF;
+    transition: 0.2s;
+}
+.plitka:hover{
+    background: #1C1F23;
+    color: #FFFFFF;
+}
+.plitka img{
+    width: 48px;
+    margin-bottom: 18px;
+}
+.plitka:hover img{
+    filter: invert(1);
+}
+.plitka p{
+    margin: 14px 0 24px;
+    font-size: 16px;
+    color: #8A9099;
+}
+.plitka b{
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 26px;
+}
+
+.pochemu{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    background: #1C1F23;
+    color: #FFFFFF;
+}
+.pochemu_sleva{
+    flex: 1;
+}
+.pochemu .nadpis{
+    color: #FFFFFF;
+}
+.pochemu_spisok li{
+    position: relative;
+    padding: 30px 0 30px 114px;
+    border-top: 1px solid #3A3F46;
+    font-size: 16px;
+    color: #B9BEC5;
+}
+.pochemu_spisok b{
+    position: absolute;
+    left: 0;
+    top: 30px;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 56px;
+    line-height: 1;
+    color: #FFC20E;
+}
+.pochemu_spisok h3{
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+.avtoparki{
+    flex: 1;
+    padding: 60px;
+    background: #FFC20E;
+    color: #1C1F23;
+}
+.avtoparki h3{
+    font-size: 44px;
+    margin-bottom: 20px;
+}
+.avtoparki li{
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 2px solid rgba(28, 31, 35, 0.15);
+    font-weight: 600;
+}
+.avtoparki .knopka{
+    margin-top: 30px;
+}
+
+.etapy{
+    background: #FFFFFF;
+}
+.etapy_spisok{
+    display: flex;
+    gap: 20px;
+    counter-reset: etap;
+}
+.etapy_spisok li{
+    flex: 1;
+    padding-top: 26px;
+    border-top: 6px solid #1C1F23;
+    font-size: 16px;
+    color: #8A9099;
+    counter-increment: etap;
+}
+.etapy_spisok li:first-child{
+    border-color: #FFC20E;
+}
+.etapy_spisok li::before{
+    content: 'Этап 0' counter(etap);
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 22px;
+    font-weight: 800;
+}
+.etapy_spisok h3{
+    margin: 10px 0;
+    color: #1C1F23;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFFFF;
+}
+th{
+    padding: 20px 26px;
+    text-align: left;
+    background: #1C1F23;
+    color: #FFFFFF;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+td{
+    padding: 18px 26px;
+    border-bottom: 1px solid #D9DAD5;
+}
+td:last-child, th:last-child{
+    text-align: right;
+    white-space: nowrap;
+}
+td:last-child{
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 24px;
+    font-weight: 800;
+}
+.gruppa td{
+    background: #F2F2EF;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 22px;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+.zapis{
+    background: #FFFFFF;
+}
+.zapis_forma{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+fieldset{
+    width: calc(50% - 12px);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 40px;
+    border: none;
+    border-left: 6px solid #FFC20E;
+    background: #F2F2EF;
+}
+legend{
+    float: left;
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 28px;
+    font-weight: 700;
+}
+label{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #8A9099;
+}
+input, select, textarea{
+    height: 62px;
+    padding: 0 20px;
+    border: 2px solid #D9DAD5;
+    border-radius: 2px;
+    background: #FFFFFF;
+    font-family: 'Fira Sans', Arial, sans-serif;
+    font-size: 18px;
+    color: #1C1F23;
+}
+textarea{
+    height: 110px;
+    padding: 16px 20px;
+}
+input:focus, select:focus, textarea:focus{
+    outline: none;
+    border-color: #FFC20E;
+}
+.shirokoe{
+    flex-basis: 100%;
+}
+.rabota{
+    flex-direction: row;
+    align-items: center;
+    flex-basis: 100%;
+    padding: 16px 20px;
+    border: 2px solid #D9DAD5;
+    background: #FFFFFF;
+    font-size: 16px;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #1C1F23;
+    cursor: pointer;
+}
+.rabota input{
+    width: 22px;
+    height: 22px;
+    accent-color: #1C1F23;
+}
+.rabota span{
+    margin-left: auto;
+    white-space: nowrap;
+    color: #8A9099;
+}
+.vybor{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+}
+.vybor input{
+    display: none;
+}
+.vybor label{
+    flex: 0 0 calc(16.66% - 9px);
+    padding: 14px 0;
+    border: 2px solid #D9DAD5;
+    background: #FFFFFF;
+    text-align: center;
+    font-size: 15px;
+    color: #1C1F23;
+    cursor: pointer;
+}
+.vybor input:checked + label{
+    background: #1C1F23;
+    border-color: #1C1F23;
+    color: #FFC20E;
+}
+.vybor input:disabled + label{
+    opacity: 0.35;
+    text-decoration: line-through;
+    cursor: not-allowed;
+}
+.zapis_forma .knopka{
+    margin-left: auto;
+}
+
+.kontakty{
+    display: flex;
+    background: #FFFFFF;
+    margin: 120px 200px 0;
+    padding: 0;
+}
+.kontakty_spisok{
+    width: 600px;
+    flex-shrink: 0;
+    padding: 60px;
+}
+.kontakty_spisok li{
+    margin-bottom: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #8A9099;
+}
+.kontakty_spisok b, .kontakty_spisok span{
+    display: block;
+    margin-top: 6px;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #1C1F23;
+}
+.kontakty_spisok b{
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 34px;
+    font-weight: 800;
+}
+.karta{
+    flex: 1;
+    height: 600px;
+    object-fit: contain;
+    background: #E9EDF1;
+    min-width: 0;
+}
+
+details{
+    margin-bottom: 2px;
+    padding: 30px 36px;
+    background: #FFFFFF;
+}
+summary{
+    display: flex;
+    justify-content: space-between;
+    font-size: 26px;
+    font-weight: 700;
+    cursor: pointer;
+}
+summary::after{
+    content: '+';
+    color: #FFC20E;
+}
+details[open] summary::after{
+    content: '–';
+}
+details p{
+    margin-top: 16px;
+    color: #8A9099;
+}
+
+.podval{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 200px 34px;
+    background: #111316;
+    color: #8A9099;
+    font-size: 16px;
+}
+.podval .logo{
+    color: #FFFFFF;
+}
+.podval_telefon{
+    margin-left: auto;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-stretch: 75%;
+    font-size: 34px;
+    font-weight: 800;
+    color: #FFC20E;
+}
+.kopirait{
+    width: 100%;
+    padding-top: 26px;
+    border-top: 1px solid #2A2E34;
+    font-size: 14px;
+}
+
+@media (max-width: 600px){
+    body{
+        font-size: 16px;
+    }
+    h2{
+        font-size: 40px;
+        margin-bottom: 28px;
+    }
+    h3{
+        font-size: 24px;
+    }
+    section{
+        padding: 64px 18px;
+    }
+    .podzagolovok{
+        font-size: 16px;
+        margin-top: -10px;
+    }
+    .verh_stroka{
+        padding: 9px 18px;
+    }
+    .verh_stroka span{
+        display: none;
+    }
+    .shapka{
+        height: 72px;
+        padding: 0 18px;
+        justify-content: space-between;
+    }
+    .menu, .telefon{
+        display: none;
+    }
+    .shapka .knopka{
+        width: auto;
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+    .logo{
+        font-size: 23px;
+    }
+    .logo img{
+        width: 42px;
+        margin-right: 10px;
+    }
+    .logo span{
+        display: none;
+    }
+    .glavnaya{
+        display: block;
+        padding: 56px 18px 70px;
+        background-size: 100% 180px;
+        background-position: left bottom;
+    }
+    .glavnaya_sleva{
+        width: 100%;
+    }
+    .glavnaya h1{
+        font-size: 58px;
+    }
+    .glavnaya_tekst{
+        font-size: 17px;
+        margin: 22px 0 30px;
+    }
+    .knopka{
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+    .knopka_kontur{
+        margin: 14px 0 0;
+    }
+    .cifry{
+        flex-wrap: wrap;
+        margin-top: 40px;
+    }
+    .cifry p{
+        width: 50%;
+        margin: 0;
+        padding: 18px 10px 18px 0;
+        border: none;
+        border-bottom: 1px solid #3A3F46;
+    }
+    .cifry b{
+        font-size: 40px;
+    }
+    .tyagach{
+        display: none;
+    }
+    .marki{
+        height: 64px;
+        padding: 0 18px;
+        gap: 12px;
+        overflow: hidden;
+        white-space: nowrap;
+        justify-content: flex-start;
+        font-size: 20px;
+    }
+    .marki i{
+        flex-shrink: 0;
+    }
+    .plitka{
+        width: 100%;
+        min-height: auto;
+        padding: 30px 24px;
+    }
+    .pochemu, .etapy_spisok, .kontakty{
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .pochemu{
+        gap: 40px;
+    }
+    .pochemu_spisok li{
+        padding-left: 64px;
+    }
+    .pochemu_spisok b{
+        font-size: 42px;
+    }
+    .avtoparki{
+        padding: 30px 24px;
+    }
+    .avtoparki h3{
+        font-size: 32px;
+    }
+    .etapy_spisok{
+        gap: 28px;
+    }
+    th, td{
+        padding: 14px 12px;
+        font-size: 14px;
+    }
+    td:last-child{
+        font-size: 19px;
+    }
+    fieldset{
+        width: 100%;
+        padding: 26px 20px;
+    }
+    fieldset label{
+        flex-basis: 100%;
+    }
+    .vybor label{
+        flex: 0 0 calc(33.33% - 7px);
+    }
+    .kontakty{
+        margin: 64px 18px 0;
+    }
+    .kontakty_spisok{
+        width: 100%;
+        padding: 34px 22px;
+    }
+    .karta{
+        height: 340px;
+    }
+    details{
+        padding: 22px 20px;
+    }
+    summary{
+        font-size: 21px;
+    }
+    .podval{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 50px 18px 30px;
+    }
+    .podval_telefon{
+        margin-left: 0;
+    }
+}
